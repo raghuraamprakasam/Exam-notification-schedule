@@ -1,0 +1,487 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Statistics Exam Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iss@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260501
+SUMMARY:Indian Statistical Service (ISS)
+DESCRIPTION:Conducted by: UPSC\nEligibility: Bachelor's degree with Statistics as a main subject\nWebsite: https://upsc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: ISS application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ssc_cgl_stats@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261201
+SUMMARY:SSC CGL - Statistical Investigator Grade II
+DESCRIPTION:Conducted by: Staff Selection Commission\nEligibility: Bachelor's degree with Statistics as a subject\nWebsite: https://ssc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: SSC CGL Stats Investigator application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ssc_cgl@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261201
+SUMMARY:SSC Combined Graduate Level (CGL) Exam
+DESCRIPTION:Conducted by: Staff Selection Commission\nEligibility: Bachelor's degree in any discipline\nWebsite: https://ssc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: SSC CGL application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ssc_chsl@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:SSC CHSL (10+2) Exam
+DESCRIPTION:Conducted by: Staff Selection Commission\nEligibility: 12th pass\nWebsite: https://ssc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: SSC CHSL application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ssc_steno@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260801
+SUMMARY:SSC Stenographer Grade C & D
+DESCRIPTION:Conducted by: Staff Selection Commission\nEligibility: 12th pass\nWebsite: https://ssc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: SSC Stenographer application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:csir_ugc_net_stats@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270401
+SUMMARY:CSIR-UGC NET for Statistics
+DESCRIPTION:Conducted by: CSIR & UGC\nEligibility: M.Sc. in Statistics or equivalent\nWebsite: https://csirnet.nta.nic.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: CSIR-UGC NET application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ugc_net@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:UGC NET (Statistics subject code)
+DESCRIPTION:Conducted by: National Testing Agency (NTA)\nEligibility: Master's degree with Statistics\nWebsite: https://ugcnet.nta.nic.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: UGC NET Statistics application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gate_statistics@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20261002
+SUMMARY:GATE Statistics (ST)
+DESCRIPTION:Conducted by: IIT/IISc\nEligibility: Bachelor's degree in Statistics/Mathematics\nWebsite: https://gate2026.iisc.ac.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: GATE Statistics application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ibps_po@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260829
+SUMMARY:IBPS Probationary Officer (PO)
+DESCRIPTION:Conducted by: IBPS\nEligibility: Bachelor's degree in any discipline\nWebsite: https://ibps.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: IBPS PO application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ibps_clerk@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260929
+SUMMARY:IBPS Clerk
+DESCRIPTION:Conducted by: IBPS\nEligibility: Bachelor's degree in any discipline\nWebsite: https://ibps.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: IBPS Clerk application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ibps_so@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261122
+SUMMARY:IBPS Specialist Officer (SO)
+DESCRIPTION:Conducted by: IBPS\nEligibility: Bachelor's degree in Statistics/Maths (for Statistics Officer posts)\nWebsite: https://ibps.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: IBPS SO application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sbi_po@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270501
+SUMMARY:SBI Probationary Officer (PO)
+DESCRIPTION:Conducted by: State Bank of India\nEligibility: Bachelor's degree in any discipline\nWebsite: https://sbi.co.in/careers
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: SBI PO application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sbi_clerk@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:SBI Clerk (Junior Associate)
+DESCRIPTION:Conducted by: State Bank of India\nEligibility: Bachelor's degree in any discipline\nWebsite: https://sbi.co.in/careers
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: SBI Clerk application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rbi_grade_b@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:RBI Grade B Officer
+DESCRIPTION:Conducted by: Reserve Bank of India\nEligibility: Bachelor's degree with Statistics (for statistics stream)\nWebsite: https://rbi.org.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: RBI Grade B application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nabard_grade_a@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260801
+SUMMARY:NABARD Grade A (Statistics)
+DESCRIPTION:Conducted by: NABARD\nEligibility: Bachelor's degree with Statistics\nWebsite: https://nabard.org/careers
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: NABARD Grade A application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sebi_grade_a@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270401
+SUMMARY:SEBI Grade A (Statistics)
+DESCRIPTION:Conducted by: SEBI\nEligibility: Bachelor's degree with Statistics\nWebsite: https://sebi.gov.in/careers
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: SEBI Grade A application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rrb_ntpc@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:RRB NTPC (Graduate)
+DESCRIPTION:Conducted by: Railway Recruitment Board\nEligibility: Bachelor's degree in any discipline\nWebsite: https://rrb.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: RRB NTPC application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rrb_group_d@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270401
+SUMMARY:RRB Group D
+DESCRIPTION:Conducted by: Railway Recruitment Board\nEligibility: 10th pass / ITI\nWebsite: https://rrb.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: RRB Group D application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rrb_je@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270501
+SUMMARY:RRB Junior Engineer (JE)
+DESCRIPTION:Conducted by: Railway Recruitment Board\nEligibility: Diploma/Degree in Engineering\nWebsite: https://rrb.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: RRB JE application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upsc_cds@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261101
+SUMMARY:UPSC Combined Defence Services (CDS)
+DESCRIPTION:Conducted by: UPSC\nEligibility: Bachelor's degree in any discipline\nWebsite: https://upsc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: UPSC CDS application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upsc_nda@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:UPSC NDA & NA
+DESCRIPTION:Conducted by: UPSC\nEligibility: 12th pass in any stream\nWebsite: https://upsc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: UPSC NDA application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upsc_epfo@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270401
+SUMMARY:UPSC EPFO (Enforcement Officer/Account Officer)
+DESCRIPTION:Conducted by: UPSC\nEligibility: Bachelor's degree in any discipline\nWebsite: https://upsc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: UPSC EPFO application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upsc_capf@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270501
+SUMMARY:UPSC CAPF (Assistant Commandant)
+DESCRIPTION:Conducted by: UPSC\nEligibility: Bachelor's degree in any discipline\nWebsite: https://upsc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: UPSC CAPF application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ssc_mts@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260601
+SUMMARY:SSC Multi-Tasking Staff (MTS)
+DESCRIPTION:Conducted by: Staff Selection Commission\nEligibility: 10th pass\nWebsite: https://ssc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: SSC MTS application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ssc_gd@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270501
+SUMMARY:SSC General Duty (GD) Constable
+DESCRIPTION:Conducted by: Staff Selection Commission\nEligibility: 10th pass / 12th pass\nWebsite: https://ssc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: SSC GD application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ibps_rrb_po@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260629
+SUMMARY:IBPS RRB PO (Officer Scale I)
+DESCRIPTION:Conducted by: IBPS\nEligibility: Bachelor's degree in any discipline\nWebsite: https://ibps.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: IBPS RRB PO application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ibps_rrb_clerk@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260629
+SUMMARY:IBPS RRB Clerk (Office Assistant)
+DESCRIPTION:Conducted by: IBPS\nEligibility: Bachelor's degree in any discipline\nWebsite: https://ibps.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: IBPS RRB Clerk application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upsc_ies_iss@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260501
+SUMMARY:UPSC IES/ISS (Indian Economic Service / Indian Statistical Service)
+DESCRIPTION:Conducted by: UPSC\nEligibility: Bachelor's degree with Statistics (for ISS)\nWebsite: https://upsc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: UPSC IES/ISS application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ssc_je@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260901
+SUMMARY:SSC Junior Engineer (JE)
+DESCRIPTION:Conducted by: Staff Selection Commission\nEligibility: Diploma/Degree in Engineering\nWebsite: https://ssc.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: SSC JE application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fci_recruitment@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271101
+SUMMARY:FCI Assistant Grade III
+DESCRIPTION:Conducted by: Food Corporation of India\nEligibility: Bachelor's degree in any discipline\nWebsite: https://fci.gov.in/careers
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: FCI Assistant Grade III application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mo_stats_recruitment@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260701
+SUMMARY:Ministry of Statistics & Programme Implementation Recruitment
+DESCRIPTION:Conducted by: MoSPI\nEligibility: Bachelor's/Master's degree in Statistics\nWebsite: https://mospi.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: MoSPI recruitment application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:state_psc_stats@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260801
+SUMMARY:State PCS - Statistical Officer
+DESCRIPTION:Conducted by: State Public Service Commissions\nEligibility: Bachelor's degree with Statistics\nWebsite: Check respective state PSC website
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: State PCS Statistical Officer application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esic_recruitment@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260601
+SUMMARY:ESIC Recruitment (UDC/Stenographer etc.)
+DESCRIPTION:Conducted by: ESIC\nEligibility: Bachelor's degree in any discipline\nWebsite: https://esic.gov.in/careers
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: ESIC Recruitment application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:icmr_recruitment@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260901
+SUMMARY:ICMR Scientist/Statistical Assistant
+DESCRIPTION:Conducted by: ICMR\nEligibility: Bachelor's/Master's degree in Statistics\nWebsite: https://icmr.gov.in/careers
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: ICMR Statistical Assistant application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isro_recruitment@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20261001
+SUMMARY:ISRO Scientist/Engineer (Statistics)
+DESCRIPTION:Conducted by: ISRO\nEligibility: Bachelor's/Master's degree in Statistics\nWebsite: https://isro.gov.in/careers
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: ISRO Statistics recruitment application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drdo_recruitment@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20261001
+SUMMARY:DRDO Scientist (Statistics)
+DESCRIPTION:Conducted by: DRDO\nEligibility: Master's degree in Statistics\nWebsite: https://drdo.gov.in/careers
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: DRDO Statistics application closes in 10 days!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nss_recruitment@examcalendar.local
+DTSTAMP:20260529T205600Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260701
+SUMMARY:NSSO Recruitment (National Sample Survey Office)
+DESCRIPTION:Conducted by: NSSO / MoSPI\nEligibility: Bachelor's degree with Statistics\nWebsite: https://mospi.gov.in
+BEGIN:VALARM
+TRIGGER;RELATED=END:-P11D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: NSSO recruitment application closes in 10 days!
+END:VALARM
+END:VEVENT
+END:VCALENDAR
